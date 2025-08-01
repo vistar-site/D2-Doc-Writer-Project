@@ -1,22 +1,3 @@
-// import { Chart } from "chart.js/auto";
-// import { Bar, Doughnut, Line, Pie ,} from "react-chartjs-2";
-
-// // Sample props.chartData format matches Chart.js expectations
-// function ChartEmbed({ chartData }) {
-
-//   return (
-//     <div class="bg-gray-200 text-xl p-5 min-w-2xl items-center mx-auto">
-//       <h4 class="text-xl font-medium text-center">Charts</h4>
-//       <div></div>
-//       <Column data={chartData} />
-//     </div>
-//   );
-// }
-
-// export default ChartEmbed;
-
-//////////////////////////////////////
-
 import React, { useState } from "react";
 import { Chart } from "chart.js/auto";
 import { Bar, Doughnut, Line, Pie } from "react-chartjs-2";
