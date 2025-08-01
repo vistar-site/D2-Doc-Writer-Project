@@ -2,9 +2,6 @@ import React, { useState } from "react";
 import { Chart } from "chart.js/auto";
 import { Bar, Doughnut, Line, Pie } from "react-chartjs-2";
 
-// Note: Geospatial maps require a different library (like react-leaflet or d3-geo)
-// and a different data structure. The code below provides a placeholder.
-
 // A utility function to generate a random hex color
 const getRandomColor = () => {
   const letters = "0123456789ABCDEF";
