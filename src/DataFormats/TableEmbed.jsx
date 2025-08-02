@@ -1,6 +1,7 @@
 function TableEmbed({ headers, rows }) {
+  
   return (
-    <div class="bg-white shadow-md rounded-lg px-4 py-8  w-[430px] h-sm md:min-h-[250px]  md:min-w-[768px]">
+    <div class="bg-white shadow-xl rounded-lg px-4 py-8 w-full mb-4">
       <div class="bg-blue-100 p-4 overflow-auto ">
         <h3 class="text-center font-bold text-xl">Data Table</h3>
         <table class="border-collapse">

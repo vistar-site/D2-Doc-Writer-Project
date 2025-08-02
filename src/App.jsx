@@ -1,5 +1,4 @@
 import Document from "./DocumentTiny.jsx";
-import DataDocument from "./DataFormats/DataComponent.jsx";
 import React, { useEffect, useState } from "react";
 import ChartEmbed from "./DataFormats/ChartEmbed.jsx";
 import TableEmbed from "./DataFormats/TableEmbed.jsx";
@@ -42,28 +41,24 @@ function App() {
 
   const test = true;
   return (
-    <div class="bg-gray-200 rounded-lg bg-gray-300 flex flex-col items-center justify-center gap-5">
-      <Document />
-      <div>
-
+    <div class="bg-white rounded-lg bg-gray-300 flex flex-col lg:flex-row justify-center gap-5 p-4">
+      <div class="bg-white w-full rounded-md">
+        <Document />
         {test ? (
-          <div className="bg-gray-50 font-sans antialiased rounded-lg overflow-hidden overflow-auto">
-            <h1 className="text-2xl font-extrabold text-center text-gray-900 my-5">
-              Dynamic Charting
-            </h1>
-            <ChartEmbed chartData={sampleChartData} />
-          </div>
+          <ChartEmbed chartData={sampleChartData} />
         ) : (
           <p>Loading chart…</p>
         )}
       </div>
-      {test ? (
-        <TableEmbed headers={sampleHeaders} rows={sampleRows} />
-      ) : (
-        <p>Loading table…</p>
-      )}
+      <div class="bg-white w-full rounded-md">
+        {test ? (
+          <TableEmbed headers={sampleHeaders} rows={sampleRows} />
+        ) : (
+          <p>Loading table…</p>
+        )}
 
-      {test ? <MapEmbed mapUrl={sampleMapUrl} /> : <p>Loading map…</p>}
+        {test ? <MapEmbed mapUrl={sampleMapUrl} /> : <p>Loading map…</p>}
+      </div>
     </div>
   );
 }

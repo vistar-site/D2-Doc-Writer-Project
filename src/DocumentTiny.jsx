@@ -32,7 +32,7 @@ function Document() {
   };
 
   return (
-    <div className="bg-white w-[430px] h-sm md:min-h-[250px]  md:min-w-[768px] p-4 rounded-lg min-w-5 shadow-lg m-5">
+    <div className="bg-white w-full h-sm p-4 rounded-lg min-w-5 shadow-xl mb-5">
       <h2 className="text-2xl text-center font-bold mb-4 text-gray-800">
         Add Text
       </h2>

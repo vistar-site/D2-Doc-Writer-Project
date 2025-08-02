@@ -134,7 +134,7 @@ export const sampleChartData = {
     {
       label: "Monthly Sales ($)",
       data: [
-        850, 780, 920, 1100, 1250, 1300, 1280, 1400, 1350, 1500, 1950, 2200,
+        850, 780, 9420, 1100, 1250, 1300, 1280, 1400, 13750, 1500, 1950, 2200,
       ],
       fill: false,
       borderColor: "#4caf50",
@@ -144,8 +144,8 @@ export const sampleChartData = {
     {
       label: "Website Traffic",
       data: [
-        12000, 11500, 13000, 14500, 15500, 16000, 15800, 17000, 16500, 18000,
-        25000, 28000,
+        12000, 11500, 1300, 14500, 15500, 1600, 15800, 1700, 16500, 18000,
+        25000, 2000,
       ],
       fill: false,
       borderColor: "#2196f3",
@@ -154,7 +154,7 @@ export const sampleChartData = {
     },
     {
       label: "Customer Sign-ups",
-      data: [150, 140, 165, 180, 195, 200, 190, 210, 205, 230, 310, 350],
+      data: [150, 140, 165, 180, 195, 1200, 1290, 2140, 2605, 2370, 310, 9350],
       fill: false,
       borderColor: "#ff9800",
       backgroundColor: "#ff9800",

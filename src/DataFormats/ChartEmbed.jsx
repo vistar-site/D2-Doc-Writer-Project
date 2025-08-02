@@ -1,28 +1,6 @@
-// import { Chart } from "chart.js/auto";
-// import { Bar, Doughnut, Line, Pie ,} from "react-chartjs-2";
-
-// // Sample props.chartData format matches Chart.js expectations
-// function ChartEmbed({ chartData }) {
-
-//   return (
-//     <div class="bg-gray-200 text-xl p-5 min-w-2xl items-center mx-auto">
-//       <h4 class="text-xl font-medium text-center">Charts</h4>
-//       <div></div>
-//       <Column data={chartData} />
-//     </div>
-//   );
-// }
-
-// export default ChartEmbed;
-
-//////////////////////////////////////
-
 import React, { useState } from "react";
 import { Chart } from "chart.js/auto";
 import { Bar, Doughnut, Line, Pie } from "react-chartjs-2";
-
-// Note: Geospatial maps require a different library (like react-leaflet or d3-geo)
-// and a different data structure. The code below provides a placeholder.
 
 // A utility function to generate a random hex color
 const getRandomColor = () => {
@@ -104,31 +82,34 @@ function ChartEmbed({ chartData }) {
   };
 
   return (
-    <div className="bg-white p-4 rounded-lg max-w-full">
-      <div className="flex flex-col sm:flex-row items-center justify-between mb-4">
-        <h4 className="text-xl font-bold text-gray-800 mb-2 sm:mb-0">
-          {chartType} Visualization
-        </h4>
-        <div className="w-full sm:w-auto">
-          <label htmlFor="chart-type-select" className="sr-only">
-            Select chart type
-          </label>
-          <select
-            id="chart-type-select"
-            value={chartType}
-            onChange={(e) => setChartType(e.target.value)}
-            className="w-full sm:w-48 p-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
-          >
-            <option value="Line">Line</option>
-            <option value="Bar">Bar</option>
-            <option value="Pie">Pie</option>
-            <option value="Doughnut">Doughnut</option>
-            <option value="Area">Area</option>
-          </select>
+    <div className="bg-white font-sans antialiased rounded-lg overflow-hidden shadow-xl overflow-auto w-full">
+      <h1 className="text-2xl font-extrabold text-center text-gray-900 my-5">
+        Dynamic Charting
+      </h1>
+      <div className="bg-white p-4">
+        <div className="flex flex-col sm:flex-row items-center justify-between mb-4">
+          <h4 className="text-xl font-bold text-gray-800 mb-2 sm:mb-0">
+            {chartType} Visualization
+          </h4>
+          <div className="w-full sm:w-auto">
+            <label htmlFor="chart-type-select" className="sr-only">
+              Select chart type
+            </label>
+            <select
+              id="chart-type-select"
+              value={chartType}
+              onChange={(e) => setChartType(e.target.value)}
+              className="w-full sm:w-48 p-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+            >
+              <option value="Line">Line</option>
+              <option value="Bar">Bar</option>
+              <option value="Pie">Pie</option>
+              <option value="Doughnut">Doughnut</option>
+              <option value="Area">Area</option>
+            </select>
+          </div>
         </div>
-      </div>
-      <div className="w-sm h-sm md:min-h-[400px]  md:min-w-[768px] ">
-        {renderChart()}
+        <div className="w-full h-full">{renderChart()}</div>
       </div>
     </div>
   );
