@@ -22,7 +22,25 @@ function App() {
   const [tableData, setTableData] = useState(null);
   const [mapUrl, setMapUrl] = useState("");
 
+  //oberver
+  const element = document.getElementById("root");
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("reveal");
+          observer.unobserve();
+        }
+      });
+    },
+    { threshold: 0.2 }
+  );
+
   useEffect(() => {
+
+    // setting up the observer
+    observer.observe(element);
     // Replace with real IDs/queries once you have access
     fetchChartData("AbCdEfGh")
       .then((data) => setChartData(data))

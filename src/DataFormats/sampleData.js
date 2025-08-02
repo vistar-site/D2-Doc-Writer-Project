@@ -110,9 +110,8 @@
 //   ["Lab Tests", 450, 480, 520, 500, 550, 530, 560, 600, 580, 610, 630, 650],
 // ];
 
- export const sampleMapUrl =
-   "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp-qtlFrTVnURcgNMSkZ_TZjdtJwlR3iry_g&s";
-
+export const sampleMapUrl =
+  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp7XIVbgi-keRTkvwPU3RSD--DNHiGgOgpvw&s";
 
 ///////////////
 export const sampleChartData = {

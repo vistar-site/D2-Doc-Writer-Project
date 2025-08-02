@@ -3,7 +3,7 @@ function MapEmbed({ mapUrl }) {
   return (
     <div class="bg-white p-3 rounded-lg shadow-xl">
       <h4 class="text-center text-xl font-bold mb-4">Sample Map</h4>
-      <img src={mapUrl} alt="Embedded map" class="w-full h-auto"/>
+      <img src={mapUrl} alt="Embedded map" class="w-full h-auto rounded-md" />
     </div>
   );
 }
