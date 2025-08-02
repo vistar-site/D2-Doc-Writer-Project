@@ -1,3 +1,5 @@
+// notice this will no be used, it is just an alternative text editor components by vistar
+
 import React, { useState, useRef, useEffect } from "react";
 import Quill from "quill";
 import "quill/dist/quill.snow.css";
